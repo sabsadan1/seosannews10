@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5eee8">
+  <title>도담도담 Vol.10 | 서산행복교육지구 소식지</title>
+  <link rel="stylesheet" href="magazine.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark logo-mark" href="#top" aria-label="도담도담 Vol.10 첫 화면"><img src="images/logo.svg" width="430" height="130" alt="도담도담 Vol.10"></a>
+    <nav id="top-nav" class="top-nav" aria-label="사업별 소식"></nav>
+  </header>
+
+  <main id="top">
+    <section class="intro intro-map" aria-labelledby="page-title">
+      <h1 id="page-title" class="sr-only">서산행복교육지구 소식지 도담도담 Vol.10</h1>
+      <div class="map-band">
+        <figure class="map-stage">
+          <img class="map-image" src="images/map.svg" width="1000" height="1000"
+            alt="서산 지도 위에 행복마을학교, 우리동네배움터, 상상마을교실, 마을기반교육과정자율학교, 별따라바다따라가유, 체험지원마을교사 활동 장소가 표시된 도담도담 Vol.10 첫 화면">
+          <svg id="map-hotspots" class="map-hotspots" viewBox="0 0 1000 1000"
+            role="group" aria-label="지도에서 소식 찾기"></svg>
+        </figure>
+        <p class="map-hint"><span class="hint-desktop">지도의 <strong>사업 이름</strong>에 마우스를 올리면 활동 장소가, 누르면 그 사업 소식이 보여요.</span><span class="hint-mobile"><strong>사업 이름</strong>을 누르면 그 사업 소식이 보여요.</span></p>
+      </div>
+      <div class="intro-bottom">
+        <span>서산행복교육지구 소식지 도담도담</span>
+        <span>VOL.10 <i aria-hidden="true">·</i> 2026</span>
+      </div>
+    </section>
+
+    <section id="stories" class="stories" aria-label="사업 소식" hidden>
+      <div id="story-list" class="story-list"></div>
+    </section>
+    <section id="story-page" class="story-page" aria-labelledby="dialog-title" hidden>
+      <nav id="story-nav" class="story-nav" aria-label="같은 사업의 다른 기관"></nav>
+      <div id="dialog-content"></div>
+    </section>
+  </main>
+
+
+  <footer>
+    <span class="footer-logo"><img src="images/lmi_logo.gif" width="267" height="35" alt="충청남도서산교육지원청"></span>
+    <p>서산행복교육지구 소식지 · 2026</p>
+  </footer>
+  <script src="magazine-data.js"></script>
+  <script src="magazine-content.js"></script>
+  <script src="map-svg.js"></script>
+  <script src="magazine.js"></script>
+</body>
+</html>
