@@ -157,7 +157,7 @@
       const categoryStories = matches.filter((story) => story.category.id === category.id);
       return `
         <section class="category-section" ${colorStyle(category)} aria-labelledby="heading-${escapeHtml(category.id)}">
-          <div class="category-heading">
+          <div class="category-heading${category.main ? " sr-only" : ""}">
             <h3 id="heading-${escapeHtml(category.id)}">${escapeHtml(category.title)}</h3>
             <p>${escapeHtml(category.subtitle)}</p>
           </div>

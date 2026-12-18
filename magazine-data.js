@@ -4,12 +4,12 @@
 // [x, y, 너비, 높이]는 지도 SVG 좌표. 지도를 바꾸면 이 숫자도 함께 맞출 것.
 window.MAP_HOTSPOTS = [
   // 사업 이름 띠 [x, y, 너비, 높이] (지도 1000×1000 기준)
-  { category: "village", box: [314, 41, 225, 66] },
-  { category: "stars", box: [94, 210, 225, 67] },
-  { category: "imagination", box: [592, 249, 225, 69] },
-  { category: "teachers", box: [49, 697, 225, 69] },
-  { category: "neighborhood", box: [707, 541, 225, 67] },
-  { category: "schools", box: [609, 904, 225, 67] }
+  { category: "village", box: [468, 176, 225, 67] },
+  { category: "stars", box: [170, 334, 225, 67] },
+  { category: "imagination", box: [678, 371, 225, 67] },
+  { category: "teachers", box: [77, 653, 225, 67] },
+  { category: "neighborhood", box: [717, 585, 225, 67] },
+  { category: "schools", box: [250, 780, 225, 67] }
 ];
 
 // 이야기마다 쓰는 칸:
@@ -28,8 +28,8 @@ window.MAGAZINE = {
       subtitle: "마을이 학교가 되고, 학교가 마을이 되는 이야기",
       folder: "001_행복마을학교/사진",
       // 사업 메인 그림(퍼즐 대신 보여 줌). pieces: 조각마다 누르는 영역 [x, y, 너비, 높이], 기관 순서대로
-      main: { image: "images/main-village.svg", width: 4000, height: 1042,
-        pieces: [[417, 505, 343, 365], [760, 505, 343, 365], [1102, 505, 343, 365], [1445, 505, 343, 365], [1787, 505, 343, 365], [2130, 505, 343, 365], [2473, 505, 343, 365], [2815, 505, 343, 365], [3158, 505, 343, 365]] },
+      main: { image: "images/main-village.svg", width: 3397, height: 1042,
+        pieces: [[111, 505, 343, 365], [454, 505, 343, 365], [796, 505, 343, 365], [1139, 505, 343, 365], [1481, 505, 343, 365], [1824, 505, 343, 365], [2167, 505, 343, 365], [2509, 505, 343, 365], [2852, 505, 343, 365]] },
       source: "001_행복마을학교/행복마을학교.hwpx",
       // 기관 소개 페이지 틀(004_2026디자인/마을학교소개001·002.svg). 협력학교 칸이 한 줄이면 첫 틀, 두 줄이면 다음 틀.
       // 좌표는 SVG 단위: top 위 조각 높이, rows 정보표 세 줄 [위, 아래], bottom 파란 띠 시작, strip 아래 회색 띠 시작
@@ -59,8 +59,8 @@ window.MAGAZINE = {
       subtitle: "학교 담장 너머, 우리 동네에서 함께 배우고 자라는 아이들",
       folder: "002_우리동네 배움터",
       // 사업 메인 그림(004_2026디자인/우리동네배움터메인001.svg). 첫 조각은 빈 조각이라 누르는 영역 없음
-      main: { image: "images/main-neighborhood.svg", width: 4000, height: 1042,
-        pieces: [[1588, 467, 380, 366], [1968, 467, 380, 366], [2349, 467, 380, 366], [2730, 467, 380, 366], [3110, 467, 380, 366]] },
+      main: { image: "images/main-neighborhood.svg", width: 3410, height: 1042,
+        pieces: [[1300, 467, 380, 366], [1680, 467, 380, 366], [2061, 467, 380, 366], [2442, 467, 380, 366], [2822, 467, 380, 366]] },
       source: "002_우리동네 배움터/2026_우리동네배움터_페이지원고.hwpx",
       // 메인 그림 아래 소개글(한 줄씩 두 줄). 원고 첫머리 소개 문단을 줄인 것
       intro: [
@@ -92,8 +92,8 @@ window.MAGAZINE = {
       subtitle: "아이들의 체험을 함께 만드는 마을교사 이야기",
       folder: "003_체험지원마을교사/사진",
       // 사업 메인 그림(004_2026디자인/체험지원마을교사메인001.svg). 퍼즐 조각 네 개 = 체험지원단 네 곳
-      main: { image: "images/main-teachers.svg", width: 4000, height: 1042,
-        pieces: [[1966, 468, 380, 380], [2346, 468, 380, 380], [2726, 468, 380, 380], [3106, 468, 380, 380]] },
+      main: { image: "images/main-teachers.svg", width: 3429, height: 1042,
+        pieces: [[1686, 468, 380, 380], [2066, 468, 380, 380], [2446, 468, 380, 380], [2826, 468, 380, 380]] },
       source: "003_체험지원마을교사/체험지원마을교사 원고.hwpx",
       // 기사형 기관 페이지(작년 마을교사소개001처럼): 리본 제목 + 기사 + 활동사진 틀
       // ribbon: 마을교사소개001.svg의 윗부분(리본)만 자른 것, photos: 마을교사소개_사진.svg(네 귀퉁이 + 가운데 칸)
@@ -113,8 +113,8 @@ window.MAGAZINE = {
       title: "상상마을교실",
       subtitle: "상상이 현실이 되는 마을 속 교실",
       // 사업 메인 그림(004_2026디자인/상상마을교실메인001.svg). 첫 파란 조각은 빈 조각이라 누르는 영역 없음
-      main: { image: "images/main-imagination.svg", width: 4000, height: 1042,
-        pieces: [[1586, 468, 380, 380], [1966, 468, 380, 380], [2346, 468, 380, 380], [2726, 468, 380, 380], [3106, 468, 380, 380]] },
+      main: { image: "images/main-imagination.svg", width: 3424, height: 1042,
+        pieces: [[1303, 468, 380, 380], [1683, 468, 380, 380], [2063, 468, 380, 380], [2443, 468, 380, 380], [2823, 468, 380, 380]] },
       // 기관 소개 페이지 틀(상상마을교실소개001.svg). 정보표 셋째 줄이 "참여 학생"이라 틀은 하나
       thirdInfo: "참여 학생",
       listOnly: true,   // 원고가 모두 항목이라 긴 줄도 점 목록으로
@@ -137,8 +137,8 @@ window.MAGAZINE = {
       title: "마을기반교육과정 자율학교",
       subtitle: "마을과 학교가 함께 만드는 배움",
       // 사업 메인 그림(004_2026디자인/마을기반메인001.svg). 첫 초록 조각은 빈 조각이라 누르는 영역 없음
-      main: { image: "images/main-schools.svg", width: 4000, height: 1042,
-        pieces: [[2346, 468, 380, 380], [2726, 468, 380, 380], [3106, 468, 380, 380]] },
+      main: { image: "images/main-schools.svg", width: 3421, height: 1041,
+        pieces: [[2060, 468, 380, 380], [2440, 468, 380, 380], [2820, 468, 380, 380]] },
       stories: [
         { title: "대산초등학교", short: "대산초", summary: "마을 연계 교육과정으로 게국지 만들기, 요리와 문화예술 활동 등 지역의 배움을 실천했습니다.", folder: "005_마을기반교육과정자율학교/마을기반교육과정자율학교_사진_대산초", source: "005_마을기반교육과정자율학교/마을기반교육과정자율학교_원고_대산초.hwpx", images: ["images/photos/schools-1-1.jpg", "images/photos/schools-1-2.jpg", "images/photos/schools-1-3.jpg", "images/photos/schools-1-4.jpg", "images/photos/schools-1-5.jpg", "images/photos/schools-1-6.jpg", "images/photos/schools-1-7.jpg", "images/photos/schools-1-8.jpg", "images/photos/schools-1-9.jpg", "images/photos/schools-1-10.jpg", "images/photos/schools-1-11.jpg", "images/photos/schools-1-12.jpg"], captions: ["과제1 · 게국지 만들기", "과제1 · 호박피자 만들기", "과제2 · 요리부(3~4학년)", "과제2 · 축구부", "과제2 · 컴퓨터부", "과제2 · 뉴스포츠부", "과제2 · 보드게임부", "과제2 · 영화감상부", "과제3 · 첼로 공연", "과제3 · 가야금 공연", "과제3 · 방송댄스 공연", "과제3 · 문화예술 공연"],
           // 잡지 기사형(팔봉중과 같은 틀). 제목 = 원고의 운영주제. 사진: 과제1·2·3 차례
@@ -179,8 +179,8 @@ window.MAGAZINE = {
       title: "별따라 바다따라가유",
       subtitle: "서산의 하늘과 바다를 교실 삼아 떠나는 배움",
       // 사업 메인 그림(004_2026디자인/별따라바다따라메인001.svg). 첫 조각은 빈 조각, 나머지 = 사업소개·바다따라 가유·별따라 가유
-      main: { image: "images/main-stars.svg", width: 4000, height: 1042,
-        pieces: [[2346, 468, 380, 380], [2726, 468, 380, 380], [3106, 468, 380, 380]] },
+      main: { image: "images/main-stars.svg", width: 3408, height: 1042,
+        pieces: [[2048, 468, 380, 380], [2428, 468, 380, 380], [2808, 468, 380, 380]] },
       folder: "006_별따라마다따라가유",
       source: "006_별따라마다따라가유/2026별따라 바다따라가유 페이지원고.hwpx",
       stories: [
