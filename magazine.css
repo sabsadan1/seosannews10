@@ -670,6 +670,7 @@ main { overflow: hidden; }
   font-size: clamp(15px, 1.5cqw, 18px);
   line-height: 1.85;
   word-break: keep-all;
+  text-align: justify;
 }
 .tc-text p { margin: 0 0 .9em; text-indent: .6em; }
 .tc-text p:last-child { margin-bottom: 0; }
@@ -1289,6 +1290,7 @@ main { overflow: hidden; }
   color: #383832;
   font-size: .98rem;
   line-height: 1.95;
+  text-align: justify;
 }
 .feature-chapter .feature-body > .feature-para:first-child::first-letter {
   float: left;
@@ -1679,6 +1681,7 @@ footer p { margin: 0; color: #d3d0c7; font-size: .7rem; }
   font-size: 1.02rem;
   line-height: 1.9;
   word-break: keep-all;
+  text-align: justify;
 }
 .ed-text p:last-child { margin-bottom: 0; }
 
@@ -1759,7 +1762,7 @@ footer p { margin: 0; color: #d3d0c7; font-size: .7rem; }
 .ed-row + .ed-row { margin-top: 1.6em; }
 .ed-row h4 { margin: 0 0 .45em; font-size: 1.05rem; font-weight: 800; letter-spacing: -.02em; }
 .ed-row h4 span { margin-right: 10px; padding: 1px 8px; background: #111; color: #fff; font-size: .8rem; vertical-align: .1em; }
-.ed-row p { margin: 0; font-size: 1.02rem; line-height: 1.9; word-break: keep-all; }
+.ed-row p { margin: 0; font-size: 1.02rem; line-height: 1.9; word-break: keep-all; text-align: justify; }
 
 @media (max-width: 980px) {
   .ed-card { --ed-margin: 190px; --ed-gap: 32px; padding: 22px 32px 44px; }
